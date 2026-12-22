@@ -1,0 +1,4 @@
+torch>=2.6,<3
+numpy
+onnxruntime
+tokenizers==0.21.4
